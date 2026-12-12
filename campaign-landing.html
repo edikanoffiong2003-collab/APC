@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=0.1, minimum-scale=0.2, maximum-scale=3.0, user-scalable=yes"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title data-translate="page_title">Senator Allwell Onyesoh | Consolidating Progress 2027</title>
   <link rel="stylesheet" href="styles.css" />
   <!-- FontAwesome Icons -->
@@ -11,6 +11,49 @@
   
   <style>
   /* NAVBAR BASE & ALIGNMENT FIX */
+
+  /* ===== MOBILE VIEW ===== */
+@media screen and (max-width: 768px) {
+  img { max-width: 100%; }
+
+  /* Navbar */
+  body { padding-top: 0; }
+  .navbar { position: sticky !important; padding: 8px 10px !important; }
+  .nav-container { flex-direction: column !important; gap: 8px; }
+  .nav-links { flex-wrap: wrap !important; justify-content: center; gap: 8px 12px !important; }
+  .nav-links li a { font-size: 12px; }
+
+  /* Keep dropdown menus on screen */
+  .nav-dropdown, .lang-dropdown-wrapper { position: static !important; }
+  .dropdown-menu-nav, .lang-dropdown-menu { top: 100% !important; right: 10px !important; left: auto !important; }
+  .lang-dropdown-menu { max-height: 60vh; overflow-y: auto; }
+
+  /* Hero */
+  .hero-container { display: flex !important; flex-direction: column !important; text-align: center; }
+  .hero-text h1 { font-size: 1.8rem !important; }
+  .candidate-img-circle { width: 240px !important; height: 240px !important; margin: 0 auto; }
+
+  /* One column for cards and grids */
+  .cards-grid,
+  .preparedness-card > div,
+  .campaign-media-section .container > div,
+  #contact .container > div { grid-template-columns: 1fr !important; }
+
+  /* Manifesto */
+  .parchment-paper { width: 100%; padding: 30px 16px; font-size: 0.95rem; }
+  .btn-live-townhall { font-size: 1rem; padding: 12px 20px; }
+
+  /* Countdown in one row */
+  .countdown-container { flex-wrap: nowrap !important; gap: 6px !important; }
+  .countdown-box { flex: 1; min-width: 0 !important; padding: 0.75rem 2px !important; }
+  .countdown-box span:first-child { font-size: 1.5rem !important; }
+  .countdown-box span:last-child { font-size: 0.65rem !important; }
+  .preparedness-card { padding: 1rem !important; }
+
+  /* Slideshow */
+  .ad-slides-container { height: 420px !important; }
+  .campaign-ad-slide > div { padding: 1rem !important; }
+}
 .navbar {
   background-color: #ffffff;
   border-bottom: 3px solid #28a745;
